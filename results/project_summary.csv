@@ -1,0 +1,2 @@
+PV_kW,Battery_kWh,CAPEX_USD,EnergyServed_pct,HourlyReliability_pct,AnnualGeneration_kWh,AnnualDemand_kWh,AnnualServed_kWh,AnnualUnmet_kWh,AnnualCurtailed_kWh,Curtailment_pct,AnnualBatteryLoss_kWh,HoursUnmet,TotalDesignEvaluations,UniqueDesigns,VerificationTestsPassed,VerificationTestsFailed
+124,490,493000,100,100,244276.869017172,65700.0000000001,65700.0000000001,0,174496.175697972,71.4337695583061,4080.69331919988,0,4672,3997,36,0
