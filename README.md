@@ -1,10 +1,17 @@
 
-# Off-Grid Solar PV and Battery Storage Optimization
+# Thermal Performance and Capital-Cost Optimization of an Off-Grid Solar PV and Battery System
 
 **Anna Ivko | Mechanical Engineering**  
 Boise State University  
 ME 401 — Engineering Systems and Applications  
 Fall 2026
+
+**Project Status:** Completed — Fall 2026
+
+**Model Verification:** 36/36 tests passed
+
+**Project Type:** Computational engineering feasibility study
+
 
 ## Project Overview
 
